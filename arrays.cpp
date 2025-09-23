@@ -23,5 +23,23 @@ int main(int argc, char const *argv[])
 
     write_to_console_each_element(numberArray, std::size(numberArray));
 
+    
+    std::cout << "------------------" << std::endl;
+    int* array = new int[5];
+    for (int i = 0; i < 5; i++)
+    {
+        array[i] = (i*10);
+    }
+    for (int i = 0; i < 5; i++)
+    {
+        std::cout << array[i] << std::endl;
+    }
+    std::cout << "------" << std::endl;
+    std::cout << *(array+4) << std::endl;   //40
+
+    double array2[5] = {1.1, 2.2, 3.3, 4.4, 5.5};
+    std::cout << sizeof(4.55) << std::endl;     //8
+    std::cout << *(array2 + 4) << std::endl;    //5.5
+
     return 0;
 }
